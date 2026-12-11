@@ -196,7 +196,7 @@ export function ReferencesPage() {
                   </ul>
                   {r.url && (
                     <a href={r.url} rel="noopener" className="btn-outline mt-6">
-                      {p.visit}
+                      {r.visit ?? p.visit}
                       <ExternalLink className="h-4 w-4" aria-hidden="true" />
                     </a>
                   )}

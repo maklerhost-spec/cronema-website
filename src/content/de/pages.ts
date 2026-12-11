@@ -172,6 +172,8 @@ export type Reference = {
   name: string;
   platform: string;
   url?: string;
+  /** Button text on the references page, overrides REFERENCES_PAGE.visit */
+  visit?: string;
   title: string;
   text: string;
   facts: string[];
@@ -215,6 +217,8 @@ export const REFERENCES: Reference[] = [
     id: "garan",
     name: "GARAN-Label",
     platform: "Shopify-App",
+    url: "https://apps.shopify.com/garan-label-1",
+    visit: "Im Shopify App Store ansehen",
     title: "EU-Gewährleistungshinweis und Haltbarkeitslabel für Shopify",
     text: "Seit dem 27.09.2026 Pflicht: der harmonisierte Hinweis zur gesetzlichen Gewährleistung und das Label für Haltbarkeitsgarantien nach EU-Verordnung 2025/1960.",
     facts: ["Durchführungsverordnung (EU) 2025/1960", "App-Embed und Produkt-Block", "Pflichtangaben automatisch im Shop"],
