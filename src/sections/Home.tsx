@@ -183,7 +183,7 @@ export function ReferenceCards() {
               </ul>
               {r.url && (
                 <a href={r.url} rel="noopener" className="mt-auto inline-flex items-center gap-1.5 pt-6 text-sm font-semibold text-ink hover:text-accent-600">
-                  {r.url.replace("https://", "")}
+                  {r.linkText ?? r.url.replace("https://", "")}
                   <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
                 </a>
               )}

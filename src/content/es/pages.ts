@@ -305,6 +305,7 @@ export const REFERENCES: DE.Reference[] = [
     "platform": "App de Shopify",
     "url": "https://apps.shopify.com/garan-label-1",
     "visit": "Ver en la Shopify App Store",
+    "linkText": "Ver la app",
     "title": "Aviso de garantía legal de la UE y etiqueta de durabilidad para Shopify",
     "text": "Obligatorio desde el 27.09.2026: el aviso armonizado sobre la garantía legal y la etiqueta para garantías de durabilidad según el Reglamento (UE) 2025/1960.",
     "facts": [
